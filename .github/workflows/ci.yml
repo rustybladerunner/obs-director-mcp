@@ -38,6 +38,8 @@ jobs:
           python -m pip install --require-hashes --only-binary=:all: -r requirements-ci.lock
       - name: Scan public source and index
         run: python tools/public_check.py
+      - name: Taste guard (local taste/ folder stays untracked)
+        run: python tools/taste_guard.py
       - name: Unit and negative-control tests
         run: python -m unittest discover -s tests -v
       - name: Build the release candidate once

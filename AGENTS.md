@@ -21,7 +21,8 @@ public release. Publication requires a current operator instruction.
   Do not publish to GitHub or a package registry without a user request.
 
 Checks: `python -m unittest discover -s tests -v`,
-`python tools/public_check.py`, and `python tools/smoke.py`.
+`python tools/public_check.py`, `python tools/taste_guard.py`, and
+`python tools/smoke.py`.
 `python tools/smoke.py --live` is read-only against configured OBS.
 
 For layout creation, use [.agents/skills/obs-layout-design/SKILL.md](.agents/skills/obs-layout-design/SKILL.md).
