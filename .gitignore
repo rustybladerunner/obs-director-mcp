@@ -49,3 +49,5 @@ htmlcov/
 .vscode/
 .DS_Store
 Thumbs.db
+# Local-only creative references (see taste.example/README.md)
+taste/
